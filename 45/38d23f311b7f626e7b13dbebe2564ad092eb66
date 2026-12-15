@@ -1,0 +1,68 @@
+ai-vision/aivision-py-be/apps/core/urls/api/biz.py
+  h_84b25c2fba2fa1 45-48,84,165-174
+ai-vision/vfe/src/i18n/locales/ja-JP.json
+  h_84b25c2fba2fa1 2458-2465
+antcollector/processor/spaceauthprocessor/processor_test.go
+  h_84b25c2fba2fa1 11,14,211-278
+antcollector/processor/spaceauthprocessor/processor.go
+  h_84b25c2fba2fa1 24-26,30,43-45,66-70,94-96
+antcollector/conf/antcollectorsignoz/gateway.yaml
+  h_84b25c2fba2fa1 56-59
+deploy/blueprints/aivision.yaml
+  h_84b25c2fba2fa1 361,373-375
+deploy/docker/compose.external-seekdb.yaml
+  h_84b25c2fba2fa1 323
+deploy/kubernetes/base/gateway.yaml
+  h_84b25c2fba2fa1 34
+ai-vision/vfe/src/i18n/locales/zh-CN.json
+  h_84b25c2fba2fa1 2471-2478
+deploy/docker/compose.yaml
+  h_84b25c2fba2fa1 365
+deploy/all-in-one/main.go
+  h_84b25c2fba2fa1 449
+antcollector/processor/spaceauthprocessor/space_gate.go
+  h_84b25c2fba2fa1 1-100
+deploy/docker/compose.external-oceanbase.yaml
+  h_84b25c2fba2fa1 323
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 5,137-139,320-342,578-600,759-787
+aivision-cli/blueprints/aivision-source.yaml
+  h_84b25c2fba2fa1 347-349
+ai-vision/vfe/src/i18n/locales/en-US.json
+  h_84b25c2fba2fa1 2479-2486
+aivision-cli/deploy/assets-manifest.json
+  h_84b25c2fba2fa1 5,10,95
+antcollector/README.md
+  h_84b25c2fba2fa1 68
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 1-105
+deploy/docker/compose.seekdb.yaml
+  h_84b25c2fba2fa1 403
+aivision-cli/blueprints/aivision.yaml
+  h_84b25c2fba2fa1 361,373-375
+ai-vision/aivision-py-be/apps/core/views/ingest_tokens.py
+  h_84b25c2fba2fa1 11,255-291
+aivision-cli/deploy/kubernetes/gateway.yaml
+  h_84b25c2fba2fa1 34
+deploy/blueprints/aivision-source.yaml
+  h_84b25c2fba2fa1 347-349
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 36-37,392-417
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 1-211
+ai-vision/vfe/tests/modelConnectionNavigationDom.test.ts
+  h_84b25c2fba2fa1 17-25,822-840
+ai-vision/aivision-py-be/apps/core/tests/test_url_auth_boundaries.py
+  h_84b25c2fba2fa1 60-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4538d23f311b7f626e7b13dbebe2564ad092eb66",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
