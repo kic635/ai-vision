@@ -1,0 +1,60 @@
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 1-99
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 1-130
+ai-vision/aivision-py-be/apps/core/urls/api/biz.py
+  h_84b25c2fba2fa1 45-48,84,165-174
+ai-vision/aivision-py-be/apps/core/views/ingest_tokens.py
+  h_84b25c2fba2fa1 11,255-291
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 37,392-415
+ai-vision/vfe/src/i18n/locales/en-US.json
+  h_84b25c2fba2fa1 2479-2486
+ai-vision/vfe/src/i18n/locales/ja-JP.json
+  h_84b25c2fba2fa1 2458-2465
+ai-vision/vfe/src/i18n/locales/zh-CN.json
+  h_84b25c2fba2fa1 2471-2478
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 5,137-139,320-342,578-600,759-787
+aivision-cli/blueprints/aivision-source.yaml
+  h_84b25c2fba2fa1 347-349
+aivision-cli/blueprints/aivision.yaml
+  h_84b25c2fba2fa1 361,373-375
+antcollector/README.md
+  h_84b25c2fba2fa1 68
+antcollector/conf/antcollectorsignoz/gateway.yaml
+  h_84b25c2fba2fa1 56-59
+antcollector/processor/spaceauthprocessor/processor.go
+  h_84b25c2fba2fa1 24-26,30,43-45,66-70,94-96
+antcollector/processor/spaceauthprocessor/processor_test.go
+  h_84b25c2fba2fa1 11,14,211-278
+antcollector/processor/spaceauthprocessor/space_gate.go
+  h_84b25c2fba2fa1 1-100
+deploy/all-in-one/main.go
+  h_84b25c2fba2fa1 449
+deploy/blueprints/aivision-source.yaml
+  h_84b25c2fba2fa1 347-349
+deploy/blueprints/aivision.yaml
+  h_84b25c2fba2fa1 361,373-375
+deploy/docker/compose.external-oceanbase.yaml
+  h_84b25c2fba2fa1 324
+deploy/docker/compose.external-seekdb.yaml
+  h_84b25c2fba2fa1 324
+deploy/docker/compose.seekdb.yaml
+  h_84b25c2fba2fa1 404
+deploy/docker/compose.yaml
+  h_84b25c2fba2fa1 366
+deploy/kubernetes/base/gateway.yaml
+  h_84b25c2fba2fa1 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6d42f74e1fbdca5a6e7f52e4853157d382c773ad",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
