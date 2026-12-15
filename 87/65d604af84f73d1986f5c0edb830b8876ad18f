@@ -1,0 +1,69 @@
+aivision-cli/blueprints/aivision.yaml
+  h_84b25c2fba2fa1 361,373-375
+antcollector/processor/spaceauthprocessor/space_gate.go
+  h_84b25c2fba2fa1 1-100
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 5,137-139,320-342,578-600,759-787
+antcollector/processor/spaceauthprocessor/processor.go
+  h_84b25c2fba2fa1 24-26,30,43-45,66-70,94-96
+deploy/all-in-one/main.go
+  h_84b25c2fba2fa1 449
+ai-vision/vfe/src/i18n/locales/en-US.json
+  h_84b25c2fba2fa1 2479-2486
+ai-vision/vfe/src/i18n/locales/zh-CN.json
+  h_84b25c2fba2fa1 2471-2478
+deploy/blueprints/aivision-source.yaml
+  h_84b25c2fba2fa1 347-349
+ai-vision/aivision-py-be/apps/core/views/ingest_tokens.py
+  h_84b25c2fba2fa1 11,255-291
+antcollector/conf/antcollectorsignoz/gateway.yaml
+  h_84b25c2fba2fa1 56-59
+ai-vision/aivision-py-be/apps/core/urls/api/biz.py
+  h_84b25c2fba2fa1 45-48,84,165-174
+deploy/blueprints/aivision.yaml
+  h_84b25c2fba2fa1 361,373-375
+antcollector/processor/spaceauthprocessor/processor_test.go
+  h_84b25c2fba2fa1 11,14,211-278
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 1-93,100-105
+  h_84b25c2fba2fa1 94-99
+ai-vision/vfe/src/i18n/locales/ja-JP.json
+  h_84b25c2fba2fa1 2458-2465
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 1,3-10,12-16,18-90,96-138
+  h_84b25c2fba2fa1 2,11,17,91-95,139-211
+aivision-cli/blueprints/aivision-source.yaml
+  h_84b25c2fba2fa1 347-349
+antcollector/README.md
+  h_84b25c2fba2fa1 68
+deploy/kubernetes/base/gateway.yaml
+  h_84b25c2fba2fa1 34
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 37,392-406,411-415,417
+  h_84b25c2fba2fa1 36,407-410,416
+ai-vision/vfe/tests/modelConnectionNavigationDom.test.ts
+  h_84b25c2fba2fa1 17-19,816-834
+aivision-cli/deploy/assets-manifest.json
+  h_84b25c2fba2fa1 5,10,95
+aivision-cli/deploy/kubernetes/gateway.yaml
+  h_84b25c2fba2fa1 34
+deploy/docker/compose.external-oceanbase.yaml
+  h_84b25c2fba2fa1 323
+deploy/docker/compose.external-seekdb.yaml
+  h_84b25c2fba2fa1 323
+deploy/docker/compose.seekdb.yaml
+  h_84b25c2fba2fa1 403
+deploy/docker/compose.yaml
+  h_84b25c2fba2fa1 365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8765d604af84f73d1986f5c0edb830b8876ad18f",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
