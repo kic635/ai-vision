@@ -1,0 +1,99 @@
+deploy/all-in-one/main.go
+  h_84b25c2fba2fa1 449-450,474
+aivision-cli/deploy/kubernetes/gateway.yaml
+  h_84b25c2fba2fa1 34-35
+deploy/kubernetes/base/gateway.yaml
+  h_84b25c2fba2fa1 34-35
+ai-vision/aivision-py-be/apps/core/views/ingest_tokens.py
+  h_84b25c2fba2fa1 11,255-291
+antcollector/processor/spaceauthprocessor/space_gate.go
+  h_84b25c2fba2fa1 1-141
+ai-vision/aivision-py-be/apps/core/services/ingest_token.py
+  h_84b25c2fba2fa1 72,101-102
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 1-468
+ai-vision/aivision-py-be/README.md
+  h_84b25c2fba2fa1 166-183
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 5,15,38-43,328-332,403-454
+antcollector/README.md
+  h_84b25c2fba2fa1 68
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 1-189
+ai-vision/vfe/src/i18n/locales/ja-JP.json
+  h_84b25c2fba2fa1 2458-2465,4481-4482,5546-5551
+ai-vision/aivision-py-be/apps/core/urls/api/biz.py
+  h_84b25c2fba2fa1 45-48,84,165-174
+aivision-cli/blueprints/aivision.yaml
+  h_84b25c2fba2fa1 113-116,365,377-381,421
+ai-vision/vfe/src/i18n/locales/en-US.json
+  h_84b25c2fba2fa1 2479-2486,4481-4482,5546-5551
+antcollector/extension/aivisionauthextension/token.go
+  h_84b25c2fba2fa1 38,111
+ai-vision/aivision-py-be/apps/core/views/langfuse_ingest.py
+  h_84b25c2fba2fa1 1038
+antcollector/processor/spaceauthprocessor/processor_test.go
+  h_84b25c2fba2fa1 11,14,211-359
+antcollector/conf/antcollectorsignoz/gateway.yaml
+  h_84b25c2fba2fa1 56-60
+deploy/docker/compose.external-seekdb.yaml
+  h_84b25c2fba2fa1 28,109,325,327
+aivision-cli/internal/deploy/kubernetes/config.go
+  h_84b25c2fba2fa1 46
+deploy/blueprints/aivision-source.yaml
+  h_84b25c2fba2fa1 98-101,351-355,451
+ai-vision/aivision-py-be/aivision_backend/settings.py
+  h_84b25c2fba2fa1 121-123
+aivision-cli/deploy/kubernetes/config.yaml
+  h_84b25c2fba2fa1 13
+aivision-cli/deploy/assets-manifest.json
+  h_84b25c2fba2fa1 5,10,75,95
+deploy/docker/compose.seekdb.yaml
+  h_84b25c2fba2fa1 30,111,405,407
+antcollector/pkg/ingestidentity/ingestidentity.go
+  h_84b25c2fba2fa1 59-64
+ai-vision/aivision-py-be/apps/core/views/onboarding_demo.py
+  h_84b25c2fba2fa1 69,108-171
+deploy/kubernetes/base/config.yaml
+  h_84b25c2fba2fa1 13
+ai-vision/vfe/tests/modelConnectionNavigationDom.test.ts
+  h_84b25c2fba2fa1 17-25,76,256-263,274-279,353,483,837-908
+aivision-cli/blueprints/aivision-source.yaml
+  h_84b25c2fba2fa1 98-101,351-355,451
+deploy/blueprints/aivision.yaml
+  h_84b25c2fba2fa1 113-116,365,377-381,421
+deploy/docker/compose.yaml
+  h_84b25c2fba2fa1 28,109,367,369
+ai-vision/aivision-py-be/apps/core/tests/test_ingest_token_api.py
+  h_84b25c2fba2fa1 12,143-153
+ai-vision/vfe/src/contexts/AgentContext.tsx
+  h_84b25c2fba2fa1 187,400-406,416
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 5,51,132-134,136-149,155-157,162-166,168-171,200-227,663-670
+  h_84b25c2fba2fa1 118-131,135,150-154,158-161,167,172-199
+deploy/docker/compose.external-oceanbase.yaml
+  h_84b25c2fba2fa1 28,109,325,327
+antcollector/extension/aivisionauthextension/token_test.go
+  h_84b25c2fba2fa1 143-156
+ai-vision/vfe/src/i18n/locales/zh-CN.json
+  h_84b25c2fba2fa1 2471-2478,4468-4469,5533-5538
+antcollector/processor/spaceauthprocessor/processor.go
+  h_84b25c2fba2fa1 24-26,30,43-45,66-70,94-96
+ai-vision/aivision-py-be/apps/core/services/credential_service.py
+  h_84b25c2fba2fa1 459-462,464-469
+ai-vision/aivision-py-be/apps/core/tests/test_url_auth_boundaries.py
+  h_84b25c2fba2fa1 60-63
+ai-vision/aivision-py-be/apps/core/models/space.py
+  h_84b25c2fba2fa1 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5930c45c65e7fcf9ceac8a3623f6d6bd60a52e6b",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
