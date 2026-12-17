@@ -1,0 +1,26 @@
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 58-76
+ai-vision/aivision-py-be/apps/core/views/agentlens_proxy.py
+  h_84b25c2fba2fa1 22,265-267,1630-1632,1659-1663,1716-1718
+ai-vision/aivision-py-be/apps/core/views/onboarding_demo.py
+  h_84b25c2fba2fa1 107,109-137
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 441
+ai-vision/vfe/src/agents/lib/observabilityV2Api.ts
+  h_84b25c2fba2fa1 97-103
+ai-vision/vfe/src/contexts/AgentContext.tsx
+  h_84b25c2fba2fa1 401
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 653,666
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c48caa462e0c7d8762054ba00baefdfea5295193",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
