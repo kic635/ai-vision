@@ -1,0 +1,44 @@
+agentlens/obschema/ddl.sql
+  h_84b25c2fba2fa1 234-241,243
+agentlens/obschema/migrations/versions/014_space_admission.py
+  h_84b25c2fba2fa1 17
+agentlens/src/agentlens/infra/ob/models.py
+  h_84b25c2fba2fa1 234
+agentlens/src/agentlens/infra/ob/tables/job_table.py
+  h_84b25c2fba2fa1 153,155-156
+agentlens/src/agentlens/infra/ob/tables/task_table.py
+  h_84b25c2fba2fa1 370,372-373
+agentlens/src/agentlens/service/space_admission.py
+  h_84b25c2fba2fa1 10,79-84,87,89,91-97,100,102,150,160,171-173,175-178,180,182
+agentlens/src/agentlens/web/routes/job.py
+  h_84b25c2fba2fa1 161,231,251-256,298,347-362,407
+agentlens/src/agentlens/web/routes/space_admission.py
+  h_84b25c2fba2fa1 3,21-26,30-35
+agentlens/tests/unit/infra/ob/test_models.py
+  h_84b25c2fba2fa1 22
+agentlens/tests/unit/infra/ob/test_native_migrations.py
+  h_84b25c2fba2fa1 20,42
+agentlens/tests/unit/service/test_space_admission.py
+  h_84b25c2fba2fa1 86-136
+agentlens/tests/unit/test_sandbox_integrations.py
+  h_84b25c2fba2fa1 997-999
+agentlens/tests/unit/web/routes/test_job_routes.py
+  h_84b25c2fba2fa1 973-979,981-984,987,989,996,998,1004,1007
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 40-42,52,143-147,166-179
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 77,443,465-502
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 4,456-457,474-475,479-482,485-486
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bdc54dcc7789dd3a7b28ada4f398781a3fead7c7",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
