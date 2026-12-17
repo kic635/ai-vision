@@ -1,0 +1,14 @@
+ai-vision/aivision-py-be/apps/core/views/agentlens_proxy.py
+  h_84b25c2fba2fa1 38-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f485366252893ca0358c1d1536a3ce60254f3278",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
