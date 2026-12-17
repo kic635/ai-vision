@@ -1,0 +1,46 @@
+agentlens/src/agentlens/service/quick_runs.py
+  h_84b25c2fba2fa1 653-656
+agentlens/src/agentlens/service/space_admission.py
+  h_84b25c2fba2fa1 226
+agentlens/src/agentlens/web/routes/space_admission.py
+  h_84b25c2fba2fa1 17-19,28-30,39-41
+agentlens/src/agentlens/web/routes/task.py
+  h_84b25c2fba2fa1 11,14,122-134,143,156
+agentlens/tests/unit/service/test_quick_runs.py
+  h_84b25c2fba2fa1 528-589
+agentlens/tests/unit/service/test_space_admission.py
+  h_84b25c2fba2fa1 161-169
+agentlens/tests/unit/web/routes/test_job_routes.py
+  h_84b25c2fba2fa1 1296-1304
+agentlens/tests/unit/web/routes/test_task_routes.py
+  h_84b25c2fba2fa1 484-493
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 25,48-53,65,136,266-268,274,277-281,284,296-298,302-304,307-309,319-322,326-328,339-341,367-371,375-387,389-415,417-421,423-435,437-441,453-500
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 78,145-150,437-451,465,500,538,597,680-685
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 41,46,333,350,354,363,464,486
+ai-vision/vfe/src/i18n/locales/en-US.json
+  h_84b25c2fba2fa1 2575-2577
+ai-vision/vfe/src/i18n/locales/ja-JP.json
+  h_84b25c2fba2fa1 2554-2556
+ai-vision/vfe/src/i18n/locales/zh-CN.json
+  h_84b25c2fba2fa1 2567-2569
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 58-59,226-235,263
+deploy/all-in-one/main.go
+  h_84b25c2fba2fa1 447-450,454,478
+deploy/docker/.env.example
+  h_84b25c2fba2fa1 59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dfc45e496e2a60b9daf8ef81ecd50fa58f3c95bd",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
