@@ -1,0 +1,14 @@
+ai-vision/aivision-py-be/apps/core/migrations/0053_alter_space_status.py
+  h_84b25c2fba2fa1 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d31ffce7d86acdfeab55d25b73b95a70f86242d5",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
