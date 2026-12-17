@@ -1,0 +1,14 @@
+ai-vision/aivision-py-be/apps/core/tests/test_diagnosis_quick_offline.py
+  h_84b25c2fba2fa1 4,56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "551f1aaf971106edcf20dc03b08463f1b235548b",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
