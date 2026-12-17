@@ -1,0 +1,14 @@
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 15,172,183-191,193-194,196-203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "387678402af6e17b6fbf939aa0e2fa7b60fd4356",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
