@@ -1,0 +1,20 @@
+ai-vision/vfe/src/i18n/locales/en-US.json
+  h_84b25c2fba2fa1 2560-2567
+ai-vision/vfe/src/i18n/locales/ja-JP.json
+  h_84b25c2fba2fa1 2539-2546
+ai-vision/vfe/src/i18n/locales/zh-CN.json
+  h_84b25c2fba2fa1 2552-2559
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 147-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6346194837cf4db419e56ed3bd41dec56cd35cd0",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
