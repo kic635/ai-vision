@@ -1,0 +1,26 @@
+agentlens/src/agentlens/service/space_admission.py
+  h_84b25c2fba2fa1 195-204
+agentlens/tests/unit/service/test_space_admission.py
+  h_84b25c2fba2fa1 93-102
+ai-vision/aivision-py-be/apps/core/migrations/0054_space_archive_attempt.py
+  h_84b25c2fba2fa1 19-20
+ai-vision/aivision-py-be/apps/core/models/space.py
+  h_84b25c2fba2fa1 68-69
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 9,15,22,173-178,182-187,192-203,205-209,223,228-239,241-243
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 559-597
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 45-46,329,485,494,503
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4af6aaec147f04fe4786a43256ee1aace817e405",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
