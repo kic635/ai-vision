@@ -1,0 +1,52 @@
+agentlens/obschema/ddl.sql
+  h_84b25c2fba2fa1 241-246
+agentlens/obschema/migrations/versions/014_space_admission.py
+  h_84b25c2fba2fa1 13-17,28
+agentlens/src/agentlens/infra/ob/models.py
+  h_84b25c2fba2fa1 235-240
+agentlens/src/agentlens/service/space_admission.py
+  h_84b25c2fba2fa1 18-23,155-175,178-187,212,214
+agentlens/tests/conftest.py
+  h_84b25c2fba2fa1 97
+agentlens/tests/unit/infra/ob/test_models.py
+  h_84b25c2fba2fa1 23
+agentlens/tests/unit/service/test_space_admission.py
+  h_84b25c2fba2fa1 137-150
+agentlens/tests/unit/test_sandbox_integrations.py
+  h_84b25c2fba2fa1 1000-1002
+ai-vision/aivision-py-be/apps/core/migrations/0054_space_archive_attempt.py
+  h_84b25c2fba2fa1 1-27
+ai-vision/aivision-py-be/apps/core/models/__init__.py
+  h_84b25c2fba2fa1 20
+ai-vision/aivision-py-be/apps/core/models/space.py
+  h_84b25c2fba2fa1 60-74
+ai-vision/aivision-py-be/apps/core/services/diagnosis_quick_run.py
+  h_84b25c2fba2fa1 96,108-111
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 9,20,168-178,191-204
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 16,504-558
+ai-vision/aivision-py-be/apps/core/views/agentlens_proxy.py
+  h_84b25c2fba2fa1 274-275,282,296
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 43,45-47,326-327,339-340,346,354,463,472-474,476,478,482,487,489-495,499-501
+ai-vision/vfe/src/i18n/locales/en-US.json
+  h_84b25c2fba2fa1 2573-2574
+ai-vision/vfe/src/i18n/locales/ja-JP.json
+  h_84b25c2fba2fa1 2552-2553
+ai-vision/vfe/src/i18n/locales/zh-CN.json
+  h_84b25c2fba2fa1 2565-2566
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 57,218-222,253
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7862c8664b35ffd1232c33ca73c5bb0ad1d26e05",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
