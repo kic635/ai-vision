@@ -1,0 +1,14 @@
+agentlens/tests/unit/service/test_space_admission.py
+  h_84b25c2fba2fa1 103,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b76c65911a351f9bdb7faa2bdeab204f3c9614af",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
