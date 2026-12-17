@@ -1,0 +1,56 @@
+agentlens/obschema/migrations/versions/014_space_admission.py
+  h_84b25c2fba2fa1 1-21
+agentlens/src/agentlens/infra/ob/models.py
+  h_84b25c2fba2fa1 6,228-233
+agentlens/src/agentlens/kernel/master/schedule_scanner.py
+  h_84b25c2fba2fa1 19,120-122
+agentlens/src/agentlens/main.py
+  h_84b25c2fba2fa1 30,111
+agentlens/src/agentlens/service/quick_runs.py
+  h_84b25c2fba2fa1 51,507-512,519,548-549,555
+agentlens/src/agentlens/service/space_admission.py
+  h_84b25c2fba2fa1 1-168
+agentlens/src/agentlens/web/routes/job.py
+  h_84b25c2fba2fa1 32,161,230-233,294-297,401
+agentlens/src/agentlens/web/routes/space_admission.py
+  h_84b25c2fba2fa1 1-27
+agentlens/tests/conftest.py
+  h_84b25c2fba2fa1 96
+agentlens/tests/unit/kernel/master/test_sandbox_schedule_isolation.py
+  h_84b25c2fba2fa1 16,28-35,37-38
+agentlens/tests/unit/service/test_space_admission.py
+  h_84b25c2fba2fa1 1-85
+ai-vision/aivision-py-be/apps/core/services/space_archive.py
+  h_84b25c2fba2fa1 10-11,40-63,66-87,90-95,97-101,106-111,114,119-126,130-149,156-165
+ai-vision/aivision-py-be/apps/core/tests/test_space_archive.py
+  h_84b25c2fba2fa1 71,77-95,363-374,376-377,379-380,393-404,406-407,410-411,430-464,467-468,470-473
+ai-vision/aivision-py-be/apps/core/views/space.py
+  h_84b25c2fba2fa1 44-45,334-335,346,455,471-472,475-476,478-481
+ai-vision/vfe/src/components/diagnose/TraceDiagnosisPanel.tsx
+  h_84b25c2fba2fa1 418
+ai-vision/vfe/src/components/diagnose/job/JobDrawer.tsx
+  h_84b25c2fba2fa1 467,499
+ai-vision/vfe/src/components/diagnose/job/TaskDetailDialog.tsx
+  h_84b25c2fba2fa1 88
+ai-vision/vfe/src/i18n/locales/en-US.json
+  h_84b25c2fba2fa1 2567-2568,2571-2573
+ai-vision/vfe/src/i18n/locales/ja-JP.json
+  h_84b25c2fba2fa1 2546-2547,2550-2552
+ai-vision/vfe/src/i18n/locales/zh-CN.json
+  h_84b25c2fba2fa1 2559-2560,2563-2565
+ai-vision/vfe/src/pages/diagnose/JobPage.tsx
+  h_84b25c2fba2fa1 794,814
+ai-vision/vfe/src/pages/settings/SettingsPage.tsx
+  h_84b25c2fba2fa1 56,148,152-153,178,188-191,212-216,228-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "152128f8e7f23b0208435c1f47948a4089677632",
+  "prompts": {},
+  "humans": {
+    "h_84b25c2fba2fa1": {
+      "author": "chuixue <2960494764@qq.com>"
+    }
+  }
+}
